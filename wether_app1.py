@@ -4,7 +4,7 @@ import pyttsx3
 engine=pyttsx3.init()
 engine.setProperty("rate",170)
 
-Api_key="7d67f0be9a1e4aee1c6b6451652d3f79"
+Api_key="API_Key"
 Url="https://api.openweathermap.org/data/2.5/weather"
 city=input("Enter city name : ")
 params={
